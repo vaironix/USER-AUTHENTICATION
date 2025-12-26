@@ -1,0 +1,14 @@
+body {
+    background: #020617;
+    color: white;
+    font-family: Arial;
+}
+
+.container {
+    padding: 40px;
+}
+
+.logout {
+    color: #38bdf8;
+    text-decoration: none;
+}
